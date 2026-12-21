@@ -1,75 +1,79 @@
 # ABISHEK S
 
-### Embedded Software Engineer | Embedded C | Firmware Development
+### Embedded Software Engineer&#x20;
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:1D4ED8\&height=4\&section=header)" width="100%"/>
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:2563EB\&height=4\&section=header)" width="100%"/>
 \</p>
 
-### ABOUT ME
+## ABOUT ME
 
-I am an Electronics and Communication Engineering undergraduate with a strong interest in Embedded Systems and Firmware Development. I have a foundation in C, C++, Data Structures, and Microcontroller Programming, with an interest in understanding low-level hardware interactions and developing efficient embedded software.
+I am an Electronics and Communication Engineering undergraduate aspiring to build a career in Embedded Software Development. My technical interests include Embedded C programming, microcontroller architecture, firmware development, and hardware–software integration.
 
-Currently undergoing Advanced Embedded Systems training at Emertxe Information Technologies, I am strengthening my knowledge of Embedded C, microcontroller architectures, and system-level programming through practical engineering exercises.
+I have a foundation in C, C++, and Data Structures, along with exposure to STM32 and Arduino microcontrollers. Currently, I am undergoing Advanced Embedded Systems training at Emertxe Information Technologies, where I am strengthening my programming and embedded development skills through hands-on practice.
 
-My goal is to build reliable, efficient, and optimized firmware solutions for real-world embedded applications.
+I am particularly interested in low-level programming, peripheral interfacing, and developing efficient and reliable firmware for embedded applications.
 
 ---
 
-### TECHNICAL SKILLS
+## TECHNICAL SKILLS
 
 **Programming Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp&theme=dark](https://skillicons.dev/icons?i=c,cpp\&theme=dark)" height="42"/> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp&theme=dark](https://skillicons.dev/icons?i=c,cpp\&theme=dark)" height="45"/>
+\</p>
 
-**Embedded Systems & Microcontrollers**
+**Embedded Systems**
 
-`Embedded C` `STM32` `Arduino Uno` `PIC18F4580`
+- Embedded C
+- STM32 Microcontrollers
+- Arduino Uno
+- PIC18F4580
+- GPIO, ADC, UART, I2C, EEPROM
 
-**Peripheral Interfacing & Communication**
+**Development Tools**
 
-`GPIO` `ADC` `UART` `I²C` `EEPROM`
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=linux,git,github,vscode\&theme=dark)" height="45"/>
+\</p>
 
-**Development Tools & Platforms**
+- STM32CubeIDE
+- Arduino IDE
+- GCC
+- Ubuntu
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=linux,git,github,vscode\&theme=dark)" height="42"/> \</p>
+**Core Concepts**
 
-`STM32CubeIDE` `Arduino IDE` `GCC` `Ubuntu`
-
-**Core Technical Concepts**
-
-`Data Structures` `Pointers` `Dynamic Memory Allocation` `File Handling` `Bitwise Operations` `Microcontroller Programming`
-
----
-
-### PROFESSIONAL INTERESTS
-
-- Embedded Software Development
-- Firmware Engineering
-- Microcontroller Architecture and Programming
+- Data Structures and Algorithms
+- Pointers and Dynamic Memory Allocation
+- File Handling
+- Bitwise Operations
+- Microcontroller Programming
 - Hardware–Software Integration
-- Low-Level Programming and System Optimization
 
 ---
 
-### CONNECT WITH ME
+## PROFESSIONAL INTERESTS
+
+Embedded Software Development · Firmware Engineering · Microcontroller Architecture · Low-Level Programming · Hardware–Software Integration
+
+---
+
+## CONNECT
 
 \<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/abishek-s-68915238b/](https://www.linkedin.com/in/abishek-s-68915238b/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)"/>
 &#x20; \</a>
 &#x20; \<a href="[https://github.com/abishek-front21](https://github.com/abishek-front21)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square\&logo=github\&logoColor=white)"/>
 &#x20; \</a>
 &#x20; \<a href="mailto\:abishekbalan86\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=flat-square\&logo=gmail\&logoColor=white)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail\&logoColor=white)"/>
 &#x20; \</a>
 \</p>
 
 \<p align="center">
-&#x20; \<sub>Developing efficient software at the intersection of hardware and technology.\</sub>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:1D4ED8,100:0F172A&height=4&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:1D4ED8,100:0F172A\&height=4\&section=footer)" width="100%"/>
+&#x20; \<sub>Building reliable embedded solutions through software and hardware.\</sub>
 \</p>
