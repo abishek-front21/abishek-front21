@@ -1,71 +1,75 @@
-# 👋 Hi, I'm ABISHEK S
+# ABISHEK S
 
-<h3 align="center"> Embedded C | Microcontroller Programming</h3>
+### Embedded Software Engineer | Embedded C | Firmware Development
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=5&section=header" width="100%"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:1D4ED8\&height=4\&section=header)" width="100%"/>
+\</p>
 
-<p align="center">
-  Interested in Embedded Systems, Firmware Development, and Hardware–Software Integration.
-  <br/>
-  Currently undergoing Advanced Embedded Systems training at Emertxe Information Technologies.
-</p>
+### ABOUT ME
 
----
+I am an Electronics and Communication Engineering undergraduate with a strong interest in Embedded Systems and Firmware Development. I have a foundation in C, C++, Data Structures, and Microcontroller Programming, with an interest in understanding low-level hardware interactions and developing efficient embedded software.
 
-## 👨‍💻 About Me
+Currently undergoing Advanced Embedded Systems training at Emertxe Information Technologies, I am strengthening my knowledge of Embedded C, microcontroller architectures, and system-level programming through practical engineering exercises.
 
-- 🎓 ECE Undergraduate at Saranathan College of Engineering.
-- 💻 Interested in Embedded Software and Firmware Development.
-- ⚙️ Focused on C Programming and Microcontroller Programming.
+My goal is to build reliable, efficient, and optimized firmware solutions for real-world embedded applications.
 
 ---
 
-## 🛠️ Technical Skills
+### TECHNICAL SKILLS
 
-**Programming:** C, C++, Embedded C
+**Programming Languages**
 
-**Microcontrollers:** STM32, Arduino Uno, PIC18F4580
+\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp&theme=dark](https://skillicons.dev/icons?i=c,cpp\&theme=dark)" height="42"/> \</p>
 
-**Tools:** STM32CubeIDE, Arduino IDE, Ubuntu, Git, GitHub, VS Code
+**Embedded Systems & Microcontrollers**
 
----
+`Embedded C` `STM32` `Arduino Uno` `PIC18F4580`
 
-## 🚀 Featured Projects
+**Peripheral Interfacing & Communication**
 
-### 🌫️ Smart Air Quality Monitoring System
-STM32-based system for monitoring air quality parameters, calculating AQI, and generating hazardous-condition alerts.
+`GPIO` `ADC` `UART` `I²C` `EEPROM`
 
-`STM32F446RE` `Embedded C` `ADC` `UART` `I²C`
+**Development Tools & Platforms**
 
-### 🚗 Car Black Box – Automotive Event Data Recorder
-PIC18F4580-based system for recording vehicle events with timestamps, password authentication, and event retrieval.
+\<p>   \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=linux,git,github,vscode\&theme=dark)" height="42"/> \</p>
 
-`PIC18F4580` `Embedded C` `EEPROM`
+`STM32CubeIDE` `Arduino IDE` `GCC` `Ubuntu`
 
----
+**Core Technical Concepts**
 
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abishek-s-68915238b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/abishek-front21">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/Abis2005/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-</p>
-
-<p align="center">
-  📧 abishekbalan86@gmail.com
-</p>
+`Data Structures` `Pointers` `Dynamic Memory Allocation` `File Handling` `Bitwise Operations` `Microcontroller Programming`
 
 ---
 
-<p align="center">
-  ✨ Building reliable embedded solutions through code and hardware.
-</p>
+### PROFESSIONAL INTERESTS
+
+- Embedded Software Development
+- Firmware Engineering
+- Microcontroller Architecture and Programming
+- Hardware–Software Integration
+- Low-Level Programming and System Optimization
+
+---
+
+### CONNECT WITH ME
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/abishek-s-68915238b/](https://www.linkedin.com/in/abishek-s-68915238b/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/abishek-front21](https://github.com/abishek-front21)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:abishekbalan86\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=flat-square\&logo=gmail\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>Developing efficient software at the intersection of hardware and technology.\</sub>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:1D4ED8,100:0F172A&height=4&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:1D4ED8,100:0F172A\&height=4\&section=footer)" width="100%"/>
+\</p>
