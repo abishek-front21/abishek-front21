@@ -1,12 +1,10 @@
-# ABISHEK S
+# 👋 ABISHEK S
 
-### Embedded Software Engineer&#x20;
+### Embedded Software Engineer 
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=4&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,100:2563EB\&height=4\&section=header)" width="100%"/>
-\</p>
+---
 
-## ABOUT ME
+## 👨‍💻 ABOUT ME
 
 I am an Electronics and Communication Engineering undergraduate aspiring to build a career in Embedded Software Development. My technical interests include Embedded C programming, microcontroller architecture, firmware development, and hardware–software integration.
 
@@ -16,34 +14,32 @@ I am particularly interested in low-level programming, peripheral interfacing, a
 
 ---
 
-## TECHNICAL SKILLS
+## 🛠️ TECHNICAL SKILLS
 
-**Programming Languages**
+### 💻 Programming Languages
 
 \<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp&theme=dark](https://skillicons.dev/icons?i=c,cpp\&theme=dark)" height="45"/>
 \</p>
 
-**Embedded Systems**
+### ⚡ Embedded Systems & Microcontrollers
 
 - Embedded C
 - STM32 Microcontrollers
 - Arduino Uno
 - PIC18F4580
-- GPIO, ADC, UART, I2C, EEPROM
+- GPIO, ADC, UART, I²C, EEPROM
 
-**Development Tools**
+### 🔧 Development Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=linux,git,github,vscode\&theme=dark)" height="45"/>
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=linux,git,github,vscode\&theme=dark)" height="45"/> \</p>
 
 - STM32CubeIDE
 - Arduino IDE
 - GCC
 - Ubuntu
 
-**Core Concepts**
+### 🧠 Core Technical Concepts
 
 - Data Structures and Algorithms
 - Pointers and Dynamic Memory Allocation
@@ -54,13 +50,17 @@ I am particularly interested in low-level programming, peripheral interfacing, a
 
 ---
 
-## PROFESSIONAL INTERESTS
+## 🎯 PROFESSIONAL INTERESTS
 
-Embedded Software Development · Firmware Engineering · Microcontroller Architecture · Low-Level Programming · Hardware–Software Integration
+- ⚙️ Embedded Software Development
+- 🔩 Firmware Engineering
+- 🖥️ Microcontroller Architecture
+- 💻 Low-Level Programming
+- 🔌 Hardware–Software Integration
 
 ---
 
-## CONNECT
+## 🤝 CONNECT WITH ME
 
 \<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/abishek-s-68915238b/](https://www.linkedin.com/in/abishek-s-68915238b/)">
@@ -75,5 +75,9 @@ Embedded Software Development · Firmware Engineering · Microcontroller Archite
 \</p>
 
 \<p align="center">
-&#x20; \<sub>Building reliable embedded solutions through software and hardware.\</sub>
+&#x20; 📧 abishekbalan86\@gmail.com
+\</p>
+
+\<p align="center">
+&#x20; \<sub>⚡ Building reliable embedded solutions through software and hardware.\</sub>
 \</p>
