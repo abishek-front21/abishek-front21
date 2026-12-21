@@ -1,6 +1,6 @@
 # 👋 Hi, I'm ABISHEK S
 
-<h3 align="center">Embedded Software Engineer | Embedded C | Microcontroller Programming</h3>
+<h3 align="center"> Embedded C | Microcontroller Programming</h3>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:2563EB&height=5&section=header" width="100%"/>
