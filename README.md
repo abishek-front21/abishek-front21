@@ -1,6 +1,6 @@
 # 👋 ABISHEK S
 
-### 💻 Embedded Software Engineer | ⚙️ Embedded C | 🔧 Firmware Development
+### 💻 Embedded Software Engineer 
 
 ---
 
